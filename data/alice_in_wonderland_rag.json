@@ -1,0 +1,490 @@
+{
+  "document_metadata": {
+    "title": "Alice's Adventures in Wonderland",
+    "author": "Lewis Carroll",
+    "retold_by": "Jennifer Bassett",
+    "illustrated_by": "Nilesh Mistry",
+    "publisher": "Oxford University Press",
+    "series": "Oxford Bookworms Library – Classics, Stage 2",
+    "headwords": 700,
+    "isbn_13": "978-0-19-422964-7",
+    "isbn_10": "0-19-422964-5",
+    "first_published_bookworms": 1994,
+    "simplified_edition": 2000,
+    "language": "English",
+    "genre": ["Classic", "Fantasy", "Children's Fiction"],
+    "total_chunks": 47
+  },
+  "chunks": [
+    {
+      "chunk_id": "chunk_001",
+      "chapter": "Story Introduction",
+      "chapter_number": 0,
+      "title": "Story Introduction",
+      "text": "This is the story of Alice's dream, one hot summer day long ago. A dream of Wonderland, where the White Rabbit wears gloves and the Caterpillar smokes a pipe, where the Mad Hatter is always having tea with the March Hare, and where the Queen of Hearts wants to cut off everyone's head. It is all very strange, but then, anything can happen in a dream world.",
+      "keywords": ["dream", "Wonderland", "White Rabbit", "Caterpillar", "Mad Hatter", "March Hare", "Queen of Hearts"],
+      "characters": ["Alice", "White Rabbit", "Caterpillar", "Mad Hatter", "March Hare", "Queen of Hearts"],
+      "setting": "Wonderland"
+    },
+    {
+      "chunk_id": "chunk_002",
+      "chapter": "Chapter 1",
+      "chapter_number": 1,
+      "title": "Down the Rabbit-Hole – Opening",
+      "text": "Alice was beginning to get very bored. She and her sister were sitting under the trees. Her sister was reading, but Alice had nothing to do. Once or twice she looked into her sister's book, but it had no pictures or conversations in it. She tried to think of something to do, but it was a hot day and she felt very sleepy and stupid. She was still sitting and thinking when suddenly a White Rabbit with pink eyes ran past her.",
+      "keywords": ["bored", "sister", "trees", "book", "hot day", "White Rabbit", "pink eyes"],
+      "characters": ["Alice", "Alice's sister", "White Rabbit"],
+      "setting": "Under the trees, outdoors"
+    },
+    {
+      "chunk_id": "chunk_003",
+      "chapter": "Chapter 1",
+      "chapter_number": 1,
+      "title": "Down the Rabbit-Hole – Following the Rabbit",
+      "text": "There was nothing really strange about seeing a rabbit. Alice was not very surprised when the Rabbit said 'Oh dear! Oh dear! I shall be late!' But then the Rabbit took a watch out of its pocket, looked at it, and hurried on. At once Alice jumped to her feet. She ran quickly across the field after the Rabbit. She did not stop to think, and when the Rabbit ran down a large rabbit-hole, Alice followed it immediately.",
+      "keywords": ["rabbit", "watch", "pocket", "late", "rabbit-hole", "follow"],
+      "characters": ["Alice", "White Rabbit"],
+      "setting": "Field, rabbit-hole entrance"
+    },
+    {
+      "chunk_id": "chunk_004",
+      "chapter": "Chapter 1",
+      "chapter_number": 1,
+      "title": "Down the Rabbit-Hole – The Fall",
+      "text": "After a little way the rabbit-hole suddenly went down, deep into the ground. Alice could not stop herself falling, and down she went too. It was a very strange hole. Alice was falling very slowly, and she had time to think and to look around her. She could see nothing below her because it was so dark. But when she looked at the sides of the hole, she could see cupboards and books and pictures on the walls. She had time to take things out of a cupboard, look at them, and then put them back in a cupboard lower down.",
+      "keywords": ["rabbit-hole", "falling", "slowly", "dark", "cupboards", "books", "pictures"],
+      "characters": ["Alice"],
+      "setting": "Inside the rabbit-hole"
+    },
+    {
+      "chunk_id": "chunk_005",
+      "chapter": "Chapter 1",
+      "chapter_number": 1,
+      "title": "Down the Rabbit-Hole – Landing and the Long Room",
+      "text": "Alice was very nearly asleep when, suddenly, she was sitting on the ground. Quickly she jumped to her feet and looked around. She could see the White Rabbit, who was hurrying away and still talking to himself. 'Oh my ears and whiskers! How late it is getting!' Alice ran after him. She was getting very near him when he suddenly turned a corner. Alice ran round the corner too, and then stopped. She was now in a long, dark room with doors all round the walls, and she could not see the White Rabbit anywhere.",
+      "keywords": ["ground", "long room", "dark", "doors", "White Rabbit", "corner"],
+      "characters": ["Alice", "White Rabbit"],
+      "setting": "Long dark room underground"
+    },
+    {
+      "chunk_id": "chunk_006",
+      "chapter": "Chapter 1",
+      "chapter_number": 1,
+      "title": "Down the Rabbit-Hole – The Gold Key and Small Door",
+      "text": "She tried to open the doors, but they were all locked. Then she saw a little glass table with three legs, and on the top of it was a very small gold key. Alice quickly took the key and tried it in all the doors, but either the locks were too big, or the key was too small, but she could not open any of the doors. Then she saw another door, a door that was only forty centimetres high. The little gold key unlocked this door easily, but of course Alice could not get through it — she was much too big. So she lay on the floor and looked through the open door, into a beautiful garden with green trees and bright flowers.",
+      "keywords": ["glass table", "gold key", "locked doors", "small door", "forty centimetres", "beautiful garden"],
+      "characters": ["Alice"],
+      "setting": "Long dark room, small door to garden"
+    },
+    {
+      "chunk_id": "chunk_007",
+      "chapter": "Chapter 1",
+      "chapter_number": 1,
+      "title": "Down the Rabbit-Hole – DRINK ME Bottle",
+      "text": "After a while Alice locked the door again, got up and went back to the glass table. She put the key down and then she saw a little bottle on the table. Round the neck of the bottle was a piece of paper with the words DRINK ME in large letters. But Alice was a careful girl. 'It can be dangerous to drink out of strange bottles,' she said. She drank a little bit very slowly. The taste was very nice, like chocolate and oranges and hot sweet coffee, and very soon Alice finished the bottle. 'What a strange feeling!' said Alice. 'I think I am getting smaller and smaller every second.' And she was. A few minutes later she was only twenty-five centimetres high.",
+      "keywords": ["DRINK ME", "bottle", "smaller", "twenty-five centimetres", "chocolate", "oranges", "coffee"],
+      "characters": ["Alice"],
+      "setting": "Long dark room, glass table"
+    },
+    {
+      "chunk_id": "chunk_008",
+      "chapter": "Chapter 1",
+      "chapter_number": 1,
+      "title": "Down the Rabbit-Hole – EAT ME Cake",
+      "text": "Alice ran at once to the small door. When she got there, she remembered that the little gold key was back on the glass table. She ran back to the table for it, but of course she was now much too small! She tried very hard to climb up the table leg, but she could not do it. At last, tired and unhappy, Alice sat down on the floor and cried. Soon she saw a little glass box near her on the floor. She opened it, and found a very small cake with the words EAT ME on it. 'Well, I will eat it,' she said. 'If I get taller, I can take the key off the table. And if I get smaller, I can get under the door.' She went on eating, and very soon the cake was finished.",
+      "keywords": ["EAT ME", "cake", "glass box", "taller", "smaller", "table leg", "gold key"],
+      "characters": ["Alice"],
+      "setting": "Long dark room"
+    },
+    {
+      "chunk_id": "chunk_009",
+      "chapter": "Chapter 2",
+      "chapter_number": 2,
+      "title": "The Pool of Tears – Alice Grows",
+      "text": "'Curiouser and curiouser!' said Alice. 'I shall be as tall as a house in a minute,' she said. Just then her head hit the ceiling of the room. She was now about three metres high. Quickly, she took the little gold key from the table and hurried to the garden door. Poor Alice! She lay on the floor and looked into the garden with one eye. She could not even put her head through the door. She began to cry again, and went on crying and crying. The tears ran down her face, and soon there was a large pool of water all around her on the floor.",
+      "keywords": ["curiouser", "three metres", "ceiling", "tears", "pool of water", "garden door"],
+      "characters": ["Alice"],
+      "setting": "Long dark room"
+    },
+    {
+      "chunk_id": "chunk_010",
+      "chapter": "Chapter 2",
+      "chapter_number": 2,
+      "title": "The Pool of Tears – The White Rabbit Returns",
+      "text": "Suddenly Alice heard a voice, and she stopped crying to listen. 'Oh, the Duchess, the Duchess! She will be so angry! I am late, and she is waiting for me. Oh dear, oh dear!' It was the White Rabbit again. He was hurrying down the long room, with some white gloves in one hand and a large fan in the other hand. Alice spoke in a quiet voice. 'Oh, please, sir—' The Rabbit jumped wildly, dropped the gloves and the fan, and hurried away as fast as he could. Alice picked up the fan and the gloves. The room was very hot, so she began to fan herself while she talked.",
+      "keywords": ["Duchess", "White Rabbit", "white gloves", "fan", "late", "angry"],
+      "characters": ["Alice", "White Rabbit", "Duchess (mentioned)"],
+      "setting": "Long dark room"
+    },
+    {
+      "chunk_id": "chunk_011",
+      "chapter": "Chapter 2",
+      "chapter_number": 2,
+      "title": "The Pool of Tears – Shrinking and Swimming",
+      "text": "Alice looked down at her hand. She was wearing one of the Rabbit's white gloves. 'Oh, I am getting smaller again!' She saw the fan in her other hand, and quickly dropped it. She was now very, very small — and the little garden door was locked again, and the little gold key was lying on the glass table. 'Things are worse than ever,' thought poor Alice. She turned away from the door, and fell into salt water, right up to her neck. At first she thought it was the sea, but then she saw it was the pool of tears. Her tears. Crying makes a lot of tears when you are three metres tall.",
+      "keywords": ["white gloves", "fan", "smaller", "salt water", "pool of tears", "swimming"],
+      "characters": ["Alice"],
+      "setting": "Pool of tears"
+    },
+    {
+      "chunk_id": "chunk_012",
+      "chapter": "Chapter 2",
+      "chapter_number": 2,
+      "title": "The Pool of Tears – The Mouse",
+      "text": "Alice swam around and looked for a way out, but the pool was very big. Just then she saw an animal in the water near her. It looked like a large animal to Alice, but it was only a mouse. 'Shall I speak to it?' thought Alice. 'Everything is very strange down here, so perhaps a mouse can talk.' She said in French, 'Where is my cat?' The mouse jumped half out of the water and looked at her angrily. 'Oh, I am so sorry!' cried Alice quickly. 'Of course, you do not like cats, do you?' 'Like cats?' cried the mouse in a high, angry voice. 'Does any mouse like cats?' But the mouse was now swimming quickly away, and soon Alice was alone again.",
+      "keywords": ["mouse", "French", "cat", "swimming", "angry", "pool"],
+      "characters": ["Alice", "Mouse"],
+      "setting": "Pool of tears"
+    },
+    {
+      "chunk_id": "chunk_013",
+      "chapter": "Chapter 2",
+      "chapter_number": 2,
+      "title": "The Pool of Tears – White Rabbit Mistakes Alice",
+      "text": "After a while the White Rabbit came past again, looking for his white gloves and his fan. 'The Duchess! The Duchess! Oh my ears and whiskers! She will cut my head off, I know she will! Oh, where did I drop my gloves?' Then he saw Alice. 'Why, Mary Ann, what are you doing here? Run home at once, and bring me some gloves and a fan. Quick, now!' Alice hurried away. But strangely, she was no longer in the long room with the little door, but outside in a wood.",
+      "keywords": ["White Rabbit", "Mary Ann", "gloves", "fan", "Duchess", "wood"],
+      "characters": ["Alice", "White Rabbit"],
+      "setting": "Wood"
+    },
+    {
+      "chunk_id": "chunk_014",
+      "chapter": "Chapter 3",
+      "chapter_number": 3,
+      "title": "Conversation with a Caterpillar – Finding the Mushroom",
+      "text": "'Now,' Alice said to herself. 'First, I must get a little bigger, and second, I must find my way into that beautiful garden. I think that will be the best plan. But oh dear! How shall I get bigger? Perhaps I must eat or drink something, but the question is, what?' Alice looked all around her at the flowers and the trees, but she could not see anything to eat. Then she saw a large mushroom near her. It was as tall as she was. She walked across to look at it, and there, on top of the mushroom, was a large caterpillar, smoking a pipe.",
+      "keywords": ["mushroom", "caterpillar", "pipe", "garden", "bigger", "flowers", "trees"],
+      "characters": ["Alice", "Caterpillar"],
+      "setting": "Wood, near a large mushroom"
+    },
+    {
+      "chunk_id": "chunk_015",
+      "chapter": "Chapter 3",
+      "chapter_number": 3,
+      "title": "Conversation with a Caterpillar – Who Are You?",
+      "text": "After a while, the Caterpillar took the pipe out of its mouth and said to Alice in a slow, sleepy voice, 'Who are you?' 'I do not really know, sir,' said Alice. 'I know who I was when I got up this morning, but I have changed so often since then. I think I am a different person now.' 'What do you mean by that?' said the Caterpillar. 'Explain yourself!' 'I cannot explain myself, sir,' said Alice, 'because I am not myself, you know.' 'I do not know,' said the Caterpillar. 'It is difficult to describe,' Alice replied politely. 'One minute I am very small, the next minute I am as tall as a house, then I am small again. Usually, I stay the same all day, and changing so often feels very strange to me.'",
+      "keywords": ["who are you", "explain yourself", "changed", "different person", "identity", "slow sleepy voice"],
+      "characters": ["Alice", "Caterpillar"],
+      "setting": "On top of the mushroom"
+    },
+    {
+      "chunk_id": "chunk_016",
+      "chapter": "Chapter 3",
+      "chapter_number": 3,
+      "title": "Conversation with a Caterpillar – Never Get Angry and the Mushroom Advice",
+      "text": "Alice felt a little cross and decided to walk away. 'Come back!' the Caterpillar called after her. 'I have something important to say.' 'Never get angry,' said the Caterpillar. Then it said, 'So you have changed, have you? How tall do you want to be?' 'I would like to be a little larger, sir, please,' said Alice. 'Eight centimetres is really very small.' For a while the Caterpillar smoked its pipe. Then it shook itself, got down off the mushroom, and moved slowly away into the grass. It said, 'One side will make you taller, and the other side will make you shorter.' It meant one side of the mushroom.",
+      "keywords": ["never get angry", "taller", "shorter", "mushroom sides", "eight centimetres", "important"],
+      "characters": ["Alice", "Caterpillar"],
+      "setting": "Near the mushroom"
+    },
+    {
+      "chunk_id": "chunk_017",
+      "chapter": "Chapter 3",
+      "chapter_number": 3,
+      "title": "Conversation with a Caterpillar – The Bird and Size Control",
+      "text": "Alice broke off a piece in each hand from opposite sides of the mushroom. She ate some of the piece in her left hand, and waited to see what would happen. A minute later her head was as high as the tallest tree in the wood. Then a bird appeared and began to fly around her head, screaming, 'Egg thief! Egg thief! Go away!' 'I am not an egg thief,' said Alice. 'Oh no?' said the bird angrily. 'But you eat eggs, do you not?' 'Well, yes, I do, but I do not steal them,' explained Alice quickly. 'We have them for breakfast, you know.' Very carefully, she ate first from one hand, then from the other, until she was about twenty-five centimetres high.",
+      "keywords": ["egg thief", "bird", "mushroom pieces", "taller", "shorter", "twenty-five centimetres", "left hand", "right hand"],
+      "characters": ["Alice", "Bird"],
+      "setting": "Wood, near mushroom"
+    },
+    {
+      "chunk_id": "chunk_018",
+      "chapter": "Chapter 4",
+      "chapter_number": 4,
+      "title": "The Cheshire Cat – The Duchess's House",
+      "text": "'That is better,' she said to herself. 'And now I must find that garden.' She began to walk through the wood, and after a while she came to a little house. There was a boy outside the door, with a large letter in his hand. His face was very like a fish, Alice thought. The Fish-Boy knocked at the door, and a second later a large plate came flying out of an open window. 'A letter for the Duchess,' the Fish-Boy shouted. He pushed the letter under the door and went away. Alice went up to the door and knocked, but there was a lot of noise inside and nobody answered. So she opened the door and walked in.",
+      "keywords": ["house", "Fish-Boy", "letter", "Duchess", "plate", "window", "noise"],
+      "characters": ["Alice", "Fish-Boy", "Duchess"],
+      "setting": "Duchess's house"
+    },
+    {
+      "chunk_id": "chunk_019",
+      "chapter": "Chapter 4",
+      "chapter_number": 4,
+      "title": "The Cheshire Cat – Kitchen Scene",
+      "text": "She found herself in a kitchen, which was full of smoke. There was a very angry cook by the fire, and in the middle of the room sat the Duchess, holding a screaming baby. Every few minutes a plate crashed to the floor. There was also a large cat, which was sitting on a chair and grinning from ear to ear. 'Please,' Alice said politely to the Duchess, 'why does your cat grin like that?' 'It is a Cheshire Cat,' said the Duchess. 'That is why.' 'I did not know that cats could grin,' said Alice. The Duchess gave the baby to Alice and hurried out of the room to get ready for croquet with the Queen.",
+      "keywords": ["kitchen", "smoke", "cook", "Duchess", "baby", "Cheshire Cat", "grinning", "croquet", "Queen"],
+      "characters": ["Alice", "Duchess", "Cook", "Cheshire Cat", "Baby"],
+      "setting": "Duchess's kitchen"
+    },
+    {
+      "chunk_id": "chunk_020",
+      "chapter": "Chapter 4",
+      "chapter_number": 4,
+      "title": "The Cheshire Cat – Baby Becomes Pig",
+      "text": "Alice took the baby outside into the wood and walked around under the trees. Then the baby began to make strange noises, and Alice looked into its face again. Its eyes were really very small for a baby, and its nose now looked very like the nose of a pig. 'Do not make noises like that, my dear,' said Alice. 'You are beginning to sound like a pig.' But a few minutes later, there was no mistake. It was a pig. Alice put it carefully on the ground, and it ran quietly away on its four legs into the wood. 'I am pleased about that,' Alice said to herself. 'It will be a good-looking pig, but it would be terrible to be a child with a face like that.'",
+      "keywords": ["baby", "pig", "strange noises", "transformation", "four legs", "wood"],
+      "characters": ["Alice", "Baby/Pig"],
+      "setting": "Wood near Duchess's house"
+    },
+    {
+      "chunk_id": "chunk_021",
+      "chapter": "Chapter 4",
+      "chapter_number": 4,
+      "title": "The Cheshire Cat – Conversation with the Cat",
+      "text": "She was thinking about pigs and children when she suddenly saw the Cheshire Cat in a tree. The Cat grinned at her, and she went nearer to it. 'Please,' she said, 'can you tell me which way to go from here?' 'But where do you want to get to?' said the Cat. 'It does not really matter—' began Alice. 'Then it does not matter which way you go,' said the Cat. 'But I would like to get somewhere,' Alice explained. 'If you just go on walking,' said the Cat, 'in the end you will arrive somewhere.' 'What kind of people live near here?' 'To the left lives a Hatter. And to the right, lives a March Hare. You can visit either of them. They are both mad.'",
+      "keywords": ["Cheshire Cat", "tree", "direction", "Hatter", "March Hare", "mad", "grin", "walking"],
+      "characters": ["Alice", "Cheshire Cat"],
+      "setting": "Wood, Cheshire Cat in a tree"
+    },
+    {
+      "chunk_id": "chunk_022",
+      "chapter": "Chapter 4",
+      "chapter_number": 4,
+      "title": "The Cheshire Cat – We're All Mad Here",
+      "text": "'But I do not want to visit mad people,' said Alice. 'We are all mad here, you know,' said the Cat. 'I am mad. You are mad.' 'How do you know that I am mad?' said Alice. 'Of course you are mad,' said the Cat. 'Only mad people come here.' Alice was thinking about this, but the Cat went on, 'Are you playing croquet with the Queen today?' 'I would like to very much,' said Alice, 'but nobody has invited me yet.' 'You will see me there,' said the Cat, and vanished. Later, the Cat appeared again. 'I forgot to ask,' said the Cat. 'What happened to the baby?' 'It turned into a pig,' Alice said. 'I am not surprised,' said the Cat, and vanished again.",
+      "keywords": ["mad", "all mad here", "croquet", "Queen", "vanished", "pig", "invited"],
+      "characters": ["Alice", "Cheshire Cat"],
+      "setting": "Wood"
+    },
+    {
+      "chunk_id": "chunk_023",
+      "chapter": "Chapter 4",
+      "chapter_number": 4,
+      "title": "The Cheshire Cat – Slow Vanishing",
+      "text": "Suddenly, there was the Cheshire Cat again, sitting in another tree. Alice jumped in surprise. 'Do you think,' she said politely, 'that you could come and go more slowly?' 'All right,' said the Cat. And this time it vanished very slowly. First its tail went, then its body, then its head, and last, the grin. 'Well! I have often seen a cat without a grin,' thought Alice, 'but never a grin without a cat!' Soon she saw the house of the March Hare in front of her. It was a large house, so she ate a little piece of mushroom to get bigger, and walked on.",
+      "keywords": ["vanish slowly", "tail", "body", "head", "grin", "grin without a cat", "March Hare's house"],
+      "characters": ["Alice", "Cheshire Cat"],
+      "setting": "Wood, near March Hare's house"
+    },
+    {
+      "chunk_id": "chunk_024",
+      "chapter": "Chapter 5",
+      "chapter_number": 5,
+      "title": "A Mad Tea-Party – Arrival and Coffee Trick",
+      "text": "There was a table under a tree outside the house, and the March Hare and the Hatter were having tea. A Dormouse was sitting between them, asleep. The three of them were all sitting together at one corner of the table, but the table was large and there were many other seats. Alice sat down in a big chair at one end. 'Have some coffee,' the March Hare said in a friendly voice. Alice looked all round the table, but she could only see a teapot. 'I do not see any coffee,' she said. 'There is not any,' said the March Hare. 'Then why did you ask me to have some?' said Alice crossly. 'It was not very polite of you.' 'It was not very polite of you to sit down. We have not invited you to tea,' said the March Hare.",
+      "keywords": ["tea-party", "March Hare", "Hatter", "Dormouse", "coffee", "teapot", "polite", "uninvited"],
+      "characters": ["Alice", "March Hare", "Hatter", "Dormouse"],
+      "setting": "Outdoor tea table under a tree"
+    },
+    {
+      "chunk_id": "chunk_025",
+      "chapter": "Chapter 5",
+      "chapter_number": 5,
+      "title": "A Mad Tea-Party – Word Games and the Watch",
+      "text": "The Hatter looked surprised, but he said, 'Why is a bird like a desk?' Alice was pleased. She enjoyed playing word games, so she said, 'That is an easy question.' 'Do you mean you know the answer?' said the March Hare. 'Yes,' said Alice. 'Then you must say what you mean,' the March Hare said. 'I do,' Alice said quickly. 'Well, I mean what I say. And that is the same thing, you know.' 'No, it is not!' said the Hatter. 'I see what I eat means one thing, but I eat what I see means something very different.' After a while the Hatter took out his watch, shook it, then looked at it sadly. 'Two days slow! I told you that butter was not good for watches!' he said angrily to the March Hare. 'It was the best butter,' said the March Hare sadly.",
+      "keywords": ["bird like a desk", "word game", "I mean what I say", "watch", "butter", "two days slow"],
+      "characters": ["Alice", "March Hare", "Hatter", "Dormouse"],
+      "setting": "Outdoor tea table"
+    },
+    {
+      "chunk_id": "chunk_026",
+      "chapter": "Chapter 5",
+      "chapter_number": 5,
+      "title": "A Mad Tea-Party – Always Six O'Clock",
+      "text": "Alice was looking at the watch with interest. 'It is a strange watch,' she said. 'It shows the day of the week, but not the time.' 'But we know the time,' said the Hatter. 'It is always six o'clock here.' Alice suddenly understood. 'Is that why there are all these cups and plates?' she said. 'It is always tea-time here, and you go on moving round the table. Is that right? But what happens when you come to the beginning again?' 'Do not ask questions,' said the March Hare crossly. 'You must tell us a story now.' 'But I do not know any stories,' said Alice.",
+      "keywords": ["six o'clock", "always tea-time", "watch", "cups", "plates", "moving round the table"],
+      "characters": ["Alice", "March Hare", "Hatter"],
+      "setting": "Outdoor tea table"
+    },
+    {
+      "chunk_id": "chunk_027",
+      "chapter": "Chapter 5",
+      "chapter_number": 5,
+      "title": "A Mad Tea-Party – The Dormouse Story and Alice Leaves",
+      "text": "Then the March Hare and the Hatter turned to the Dormouse. 'Wake up, Dormouse!' they shouted loudly in its ears. 'Tell us a story.' The Dormouse woke up and quickly began to tell a story, but a few minutes later it was asleep again. The March Hare poured a little hot tea on its nose, and the Hatter began to look for a clean plate. Alice decided to leave and walked away into the wood. She looked back once, and the March Hare and the Hatter were trying to put the Dormouse into the teapot. 'Well, I will not go there again,' said Alice. 'What a stupid tea-party it was!'",
+      "keywords": ["Dormouse", "story", "asleep", "hot tea on nose", "teapot", "stupid tea-party", "leave"],
+      "characters": ["Alice", "March Hare", "Hatter", "Dormouse"],
+      "setting": "Outdoor tea table, then wood"
+    },
+    {
+      "chunk_id": "chunk_028",
+      "chapter": "Chapter 5",
+      "chapter_number": 5,
+      "title": "A Mad Tea-Party – Back to the Long Room and Garden",
+      "text": "Just then Alice saw a door in one of the trees. 'How curious!' she thought. 'But everything is strange today. I think I will go in.' So she went in. And there she was, back in the long room with the little glass table. At once, she picked up the gold key from the table, unlocked the little door into the garden, and then began to eat a piece of mushroom. When she was down to about thirty centimetres high, she walked through the door, and then, at last, she was in the beautiful garden with its green trees and bright flowers.",
+      "keywords": ["door in tree", "long room", "gold key", "mushroom", "thirty centimetres", "beautiful garden"],
+      "characters": ["Alice"],
+      "setting": "Tree door, long room, beautiful garden"
+    },
+    {
+      "chunk_id": "chunk_029",
+      "chapter": "Chapter 6",
+      "chapter_number": 6,
+      "title": "The Queen's Game of Croquet – Rose Gardeners",
+      "text": "Near the door there was a rose-tree and three gardeners, who were looking at the roses in a very worried way. 'What is the matter?' Alice said to them. 'You see, Miss,' said the first gardener, 'these roses are white, but the Queen only likes red roses, and she—' 'The Queen!' said the second gardener suddenly, and at once, the three gardeners lay down flat on their faces. Alice turned round and saw a great crowd of people. It was a pack of cards, walking through the garden. There were clubs who were soldiers, and diamonds, and ten little children who were hearts.",
+      "keywords": ["rose-tree", "white roses", "red roses", "gardeners", "Queen", "pack of cards", "soldiers", "clubs", "diamonds", "hearts"],
+      "characters": ["Alice", "Gardeners", "Queen of Hearts", "King of Hearts"],
+      "setting": "Beautiful garden"
+    },
+    {
+      "chunk_id": "chunk_030",
+      "chapter": "Chapter 6",
+      "chapter_number": 6,
+      "title": "The Queen's Game of Croquet – Meeting the Queen",
+      "text": "Next came some Kings and Queens. Then Alice saw the White Rabbit, and behind him, the Knave of Hearts. And last of all, came THE KING AND QUEEN OF HEARTS. When the crowd came near to Alice, they all stopped and looked at her, and the Queen said, 'Who are you?' 'My name is Alice, Your Majesty,' said Alice very politely. But she thought to herself, 'They are only a pack of cards. I do not need to be afraid of them!' The Queen saw the white roses and her face turned red and angry. 'Off with their heads!' she shouted, and soldiers hurried up to take the gardeners away. The Queen turned to Alice. 'Can you play croquet?' she shouted. 'Yes!' shouted Alice.",
+      "keywords": ["King of Hearts", "Queen of Hearts", "Knave of Hearts", "White Rabbit", "Off with their heads", "croquet", "pack of cards", "Your Majesty"],
+      "characters": ["Alice", "Queen of Hearts", "King of Hearts", "Knave of Hearts", "White Rabbit"],
+      "setting": "Beautiful garden"
+    },
+    {
+      "chunk_id": "chunk_031",
+      "chapter": "Chapter 6",
+      "chapter_number": 6,
+      "title": "The Queen's Game of Croquet – Strange Croquet Game",
+      "text": "It was the strangest game of croquet in Alice's life! The balls were hedgehogs, and the mallets were flamingoes. And the hoops were made by soldiers, who turned over and stood on their hands and feet. Alice held her flamingo's body under her arm, but the flamingo turned its long neck first this way and then that way. At last, Alice was ready to hit the ball with the flamingo's head. But by then, the hedgehog was tired of waiting and was walking away across the croquet-ground. The players all played at the same time, and they were always arguing and fighting for hedgehogs. Nobody could agree about anything. Very soon, the Queen was wildly angry, and went around shouting 'Off with his head!' or 'Off with her head!' about once a minute.",
+      "keywords": ["croquet", "hedgehogs", "flamingoes", "mallets", "balls", "hoops", "soldiers", "Off with his head", "arguing"],
+      "characters": ["Alice", "Queen of Hearts", "Players"],
+      "setting": "Croquet ground in the garden"
+    },
+    {
+      "chunk_id": "chunk_032",
+      "chapter": "Chapter 6",
+      "chapter_number": 6,
+      "title": "The Queen's Game of Croquet – Cheshire Cat Appears",
+      "text": "Alice began to feel worried. 'The Queen is sure to argue with me soon,' she thought. 'And what will happen to me then? They are cutting people's heads off all the time here. I am surprised there is anyone left alive!' Just then she saw something very strange. She watched carefully, and after a minute or two she saw that the thing was a grin. 'It is the Cheshire Cat,' she said to herself. 'Now I will have somebody to talk to.' 'How are you getting on?' said the Cat, when its mouth appeared. Slowly the Cat's eyes, then its ears, and then the rest of its head appeared. But it stopped at the neck, and its body did not appear.",
+      "keywords": ["worried", "heads", "Cheshire Cat", "grin", "mouth", "body", "neck"],
+      "characters": ["Alice", "Cheshire Cat"],
+      "setting": "Croquet ground"
+    },
+    {
+      "chunk_id": "chunk_033",
+      "chapter": "Chapter 6",
+      "chapter_number": 6,
+      "title": "The Queen's Game of Croquet – The Cat's Head Trouble",
+      "text": "Alice began to tell the Cat all about the game. 'It is very difficult to play,' she said. 'Everybody argues all the time, and the hoops and the hedgehogs walk away.' 'How do you like the Queen?' said the Cat quietly. 'I do not,' said Alice. 'She is very—' Just then she saw the Queen behind her, so she went on, '—clever. She is the best player here.' The Queen smiled and walked past. 'Who are you talking to?' said the King. 'It is a friend of mine — a Cheshire Cat,' said Alice. 'I am not sure that I like it,' said the King. The Queen did not look round. 'Off with its head!' she shouted. 'Call for the executioner!' But when the executioner arrived, everybody began to argue. 'I cannot cut off a head,' said the executioner, 'if there is not a body to cut it off from.'",
+      "keywords": ["executioner", "head", "no body", "King", "Queen", "argument", "Cheshire Cat"],
+      "characters": ["Alice", "Cheshire Cat", "King of Hearts", "Queen of Hearts", "Executioner"],
+      "setting": "Croquet ground"
+    },
+    {
+      "chunk_id": "chunk_034",
+      "chapter": "Chapter 6",
+      "chapter_number": 6,
+      "title": "The Queen's Game of Croquet – Mock Turtle and Gryphon",
+      "text": "The Queen stopped shouting and said to Alice, 'Have you seen the Mock Turtle yet?' 'No,' said Alice. 'I am not sure what a Mock Turtle is.' 'Then come with me,' said the Queen. They found the Mock Turtle down by the sea. Next to him was a Gryphon, asleep in the sun. Then the Queen hurried away, saying, 'I have to get on with some executions.' The Gryphon woke up, and said sleepily to Alice, 'It is just talk, you know. They never execute anybody.' Alice was pleased to hear this. But they were very friendly, and sang songs and told her many stories about their lives. The Mock Turtle was in the middle of a very sad song when they all heard a shout a long way away: 'It is beginning!'",
+      "keywords": ["Mock Turtle", "Gryphon", "sea", "executions", "just talk", "sad song", "stories"],
+      "characters": ["Alice", "Queen of Hearts", "Mock Turtle", "Gryphon"],
+      "setting": "By the sea"
+    },
+    {
+      "chunk_id": "chunk_035",
+      "chapter": "Chapter 7",
+      "chapter_number": 7,
+      "title": "Who Stole the Tarts? – The Trial Begins",
+      "text": "The King and Queen of Hearts were sitting on their thrones when Alice and the Gryphon arrived. There was a great crowd of birds and animals, and all the pack of cards. Soldiers stood all around the Knave of Hearts, and near the King was the White Rabbit, with a trumpet in one hand. In the middle of the room there was a table, with a large plate of tarts on it. Then the White Rabbit called out loudly, 'Silence! The trial of the Knave of Hearts will now begin!' He took out a long piece of paper, and read: 'The Queen of Hearts, she made some tarts, / All on a summer day. / The Knave of Hearts, he stole those tarts, / And took them all away.'",
+      "keywords": ["trial", "Knave of Hearts", "tarts", "thrones", "White Rabbit", "trumpet", "jury", "poem"],
+      "characters": ["King of Hearts", "Queen of Hearts", "Knave of Hearts", "White Rabbit", "Alice", "Gryphon"],
+      "setting": "Trial room / courtroom"
+    },
+    {
+      "chunk_id": "chunk_036",
+      "chapter": "Chapter 7",
+      "chapter_number": 7,
+      "title": "Who Stole the Tarts? – The Jury",
+      "text": "Alice looked at the jury, who were now writing everything down. It was a very strange jury. Some of the jurymen were animals, and the others were birds. Then the White Rabbit blew his trumpet three times, and called out, 'First witness!' The first witness was the Hatter. He came in with a teacup in one hand and a piece of bread-and-butter in the other hand. 'I am very sorry, Your Majesty,' he said. 'I was in the middle of tea when the trial began.' 'Take off your hat,' the King said. 'It is not mine,' said the Hatter. 'Stolen! Write that down,' the King said to the jury. 'I keep hats to sell,' explained the Hatter. 'I do not have a hat myself. I am a Hatter.'",
+      "keywords": ["jury", "animals", "birds", "Hatter", "witness", "teacup", "bread-and-butter", "stolen hat"],
+      "characters": ["Alice", "King of Hearts", "Hatter", "White Rabbit", "Jury"],
+      "setting": "Trial room / courtroom"
+    },
+    {
+      "chunk_id": "chunk_037",
+      "chapter": "Chapter 7",
+      "chapter_number": 7,
+      "title": "Who Stole the Tarts? – Alice is Called",
+      "text": "Just then Alice had a strange feeling. After a minute or two she understood what it was. She was getting bigger and taller. 'Do not push like that,' said the Dormouse, who was sitting next to her. 'I am nearly falling off my seat.' 'I am very sorry,' Alice said politely. 'I am getting bigger and taller, you see.' 'Well, you cannot do that here,' said the Dormouse crossly, and he got up and moved to another seat. The King looked worried and told the White Rabbit to call another witness. Then, to her great surprise, he called out loudly, 'Alice!' 'Here!' cried Alice, jumping to her feet. 'What do you know about these tarts?' said the King. 'Nothing,' said Alice.",
+      "keywords": ["bigger", "taller", "Dormouse", "witness", "Alice called", "nothing", "tarts"],
+      "characters": ["Alice", "King of Hearts", "Dormouse", "White Rabbit"],
+      "setting": "Trial room / courtroom"
+    },
+    {
+      "chunk_id": "chunk_038",
+      "chapter": "Chapter 7",
+      "chapter_number": 7,
+      "title": "Who Stole the Tarts? – The Letter Evidence",
+      "text": "The Queen was looking hard at Alice. Now she said, 'All people a mile high must leave the room.' 'I am not a mile high,' said Alice. 'And I will not leave the room. I want to hear the evidence.' Then the White Rabbit said, 'We have just found this letter. There is no name on it, but I think the Knave wrote it.' 'No, I did not!' said the Knave loudly. 'Read it to us,' said the King. 'Where shall I begin, Your Majesty?' asked the Rabbit. 'Begin at the beginning,' said the King, 'and go on until you get to the end, then stop.' Everybody listened very carefully while the White Rabbit read the mysterious letter which spoke of giving, taking, and returning things, but made no clear sense.",
+      "keywords": ["mile high", "letter", "evidence", "Knave", "begin at the beginning", "mysterious", "nonsense"],
+      "characters": ["Alice", "Queen of Hearts", "King of Hearts", "Knave of Hearts", "White Rabbit"],
+      "setting": "Trial room / courtroom"
+    },
+    {
+      "chunk_id": "chunk_039",
+      "chapter": "Chapter 7",
+      "chapter_number": 7,
+      "title": "Who Stole the Tarts? – Alice Argues and Wakes Up",
+      "text": "Alice said, 'It is all nonsense! It does not mean anything.' 'No, no!' said the Queen. 'Off with his head! The jury can say what it thinks later.' 'What nonsense!' said Alice loudly. 'The jury must decide first. You cannot—' 'Be quiet!' said the Queen, her face turning red. 'I will not!' said Alice. 'Off with her head!' screamed the Queen. Nobody moved. 'It does not matter what you say,' said Alice. 'You are only a pack of cards!' Then the pack of cards flew up into the sky and began to fall on Alice's face. She gave a little scream and woke up. She was lying next to her sister under the trees, and some leaves were falling on her face. 'Oh, I have had a very curious dream!' said Alice.",
+      "keywords": ["nonsense", "Off with her head", "pack of cards", "flying cards", "woke up", "sister", "curious dream", "leaves"],
+      "characters": ["Alice", "Queen of Hearts", "Knave of Hearts"],
+      "setting": "Trial room, then back under the trees"
+    },
+    {
+      "chunk_id": "chunk_040",
+      "chapter": "About the Author",
+      "chapter_number": 8,
+      "title": "About Lewis Carroll",
+      "text": "Lewis Carroll (his real name was Charles Lutwidge Dodgson) was born in 1832, and was the third child of a family of eleven children. When he was a child, Charles was very good at writing word games and puzzles, and later he was also good at Latin and mathematics. He went to Rugby School, and then to Christ Church at the University of Oxford. He taught mathematics at Christ Church from 1855 until his death in 1898. His most famous work is Alice's Adventures in Wonderland. It began as a story told to a real little girl, called Alice Liddell, during a boat trip on the river one summer, and was published as a book in 1865. A second story about Alice, called Through the Looking-Glass and What Alice Found There, followed in 1871.",
+      "keywords": ["Lewis Carroll", "Charles Lutwidge Dodgson", "1832", "Oxford", "mathematics", "Alice Liddell", "1865", "Through the Looking-Glass"],
+      "characters": ["Lewis Carroll", "Alice Liddell"],
+      "setting": "Biography"
+    },
+    {
+      "chunk_id": "chunk_041",
+      "chapter": "Glossary",
+      "chapter_number": 9,
+      "title": "Key Vocabulary – Glossary",
+      "text": "appear: to come where somebody can see you. argue: to talk angrily with someone when you do not agree. croquet: a game using mallets to knock balls through small hoops. curious: strange. dream: a picture in your head when you are asleep. duchess: the title of an important woman. evidence: information about something or someone given at a law trial. execution: cutting somebody's head off. grin: a big, friendly smile. invite: to ask someone to come somewhere, or to do something. jury: twelve people at a trial who listen to the evidence and then decide if someone is a criminal or not. mad: ill in the head. nonsense: silly or stupid talk or ideas. polite: saying things like 'please' and 'thank you'. trial: the time when people decide if someone has done something wrong. vanish: to go away very quickly or surprisingly. witness: somebody who gives evidence at a trial.",
+      "keywords": ["appear", "argue", "croquet", "curious", "dream", "duchess", "evidence", "execution", "grin", "jury", "mad", "nonsense", "polite", "trial", "vanish", "witness"],
+      "characters": [],
+      "setting": "Reference"
+    },
+    {
+      "chunk_id": "chunk_042",
+      "chapter": "Themes",
+      "chapter_number": 10,
+      "title": "Major Themes – Identity and Self",
+      "text": "A recurring theme throughout Alice's Adventures in Wonderland is Alice's uncertainty about her own identity. When the Caterpillar asks 'Who are you?', Alice cannot answer clearly, saying she does not really know because she has changed so often. This reflects the confusion of growing up and not knowing who one truly is. Alice's size changes throughout the story — she grows very tall and shrinks very small — which serves as a metaphor for the instability of her sense of self during her dream adventure.",
+      "keywords": ["identity", "who are you", "caterpillar", "changing size", "growing up", "self", "metaphor"],
+      "characters": ["Alice", "Caterpillar"],
+      "setting": "Thematic analysis"
+    },
+    {
+      "chunk_id": "chunk_043",
+      "chapter": "Themes",
+      "chapter_number": 10,
+      "title": "Major Themes – Nonsense and Logic",
+      "text": "Lewis Carroll uses deliberate nonsense and inverted logic throughout the story to create humour and to challenge conventional rules. At the Mad Hatter's tea party, word games are played that twist language meanings. The trial at the end of the story presents a legal proceeding with no proper logic, where the Queen demands punishment before the jury decides guilt. The Cheshire Cat's philosophical observation that everyone in Wonderland is mad represents the story's playful subversion of rational rules.",
+      "keywords": ["nonsense", "logic", "word games", "Mad Hatter", "trial", "Cheshire Cat", "mad", "subversion", "humour"],
+      "characters": ["Mad Hatter", "March Hare", "Queen of Hearts", "Cheshire Cat", "Alice"],
+      "setting": "Thematic analysis"
+    },
+    {
+      "chunk_id": "chunk_044",
+      "chapter": "Themes",
+      "chapter_number": 10,
+      "title": "Major Themes – Authority and Power",
+      "text": "The Queen of Hearts represents arbitrary, irrational authority. She constantly shouts 'Off with their heads!' but the Gryphon reveals to Alice that nobody is ever actually executed — it is all just talk and bluster. The King, the jury, and the court all function chaotically, showing that power and authority in Wonderland are absurd. Alice herself grows more confident as the story progresses, and by the trial scene she stands up to the Queen directly, calling the royal court 'only a pack of cards'.",
+      "keywords": ["Queen of Hearts", "authority", "power", "Off with their heads", "Gryphon", "trial", "pack of cards", "confidence", "Alice"],
+      "characters": ["Queen of Hearts", "King of Hearts", "Alice", "Gryphon"],
+      "setting": "Thematic analysis"
+    },
+    {
+      "chunk_id": "chunk_045",
+      "chapter": "Characters",
+      "chapter_number": 11,
+      "title": "Character Summary – Alice",
+      "text": "Alice is the protagonist of the story. She is curious, polite, and brave. She follows the White Rabbit out of boredom and curiosity, falling down a rabbit-hole into Wonderland. Throughout the story she grows and shrinks due to eating and drinking magical items. She questions the strange inhabitants of Wonderland, tries to remain polite, but grows increasingly confident and assertive. By the end she stands up to the Queen of Hearts and dismisses all of Wonderland as 'only a pack of cards' before waking from her dream.",
+      "keywords": ["Alice", "protagonist", "curious", "polite", "brave", "confident", "grows", "shrinks", "dream"],
+      "characters": ["Alice"],
+      "setting": "Character reference"
+    },
+    {
+      "chunk_id": "chunk_046",
+      "chapter": "Characters",
+      "chapter_number": 11,
+      "title": "Character Summary – Supporting Characters",
+      "text": "White Rabbit: A rabbit with pink eyes and a pocket watch, always late, who leads Alice into Wonderland. Caterpillar: A wise but unhelpful creature sitting on a mushroom who questions Alice's identity. Cheshire Cat: A grinning cat who can vanish, known for its philosophical remarks including 'We are all mad here'. Mad Hatter: Host of an endless tea party, obsessed with word games and a broken watch. March Hare: Co-host of the tea party, equally eccentric. Queen of Hearts: The fearsome ruler who constantly shouts 'Off with their heads!' Knave of Hearts: Accused of stealing the Queen's tarts. Duchess: A bad-tempered noblewoman whose baby turns into a pig.",
+      "keywords": ["White Rabbit", "Caterpillar", "Cheshire Cat", "Mad Hatter", "March Hare", "Queen of Hearts", "Knave of Hearts", "Duchess", "Dormouse"],
+      "characters": ["White Rabbit", "Caterpillar", "Cheshire Cat", "Mad Hatter", "March Hare", "Queen of Hearts", "Knave of Hearts", "Duchess"],
+      "setting": "Character reference"
+    },
+    {
+      "chunk_id": "chunk_047",
+      "chapter": "Plot Summary",
+      "chapter_number": 12,
+      "title": "Full Plot Summary",
+      "text": "Alice, a young girl, falls down a rabbit-hole while following a White Rabbit and lands in Wonderland. She finds a long dark room with a small door leading to a beautiful garden but cannot fit through. By drinking from a bottle labelled DRINK ME she shrinks, and by eating a cake labelled EAT ME she grows. She cries a pool of tears, swims with a mouse, and is mistaken for a servant by the White Rabbit. She meets a Caterpillar on a mushroom who helps her control her size. She enters the Duchess's house, meets the Cheshire Cat, and carries a baby that turns into a pig. She attends the Mad Hatter's endless tea party and eventually finds her way into the beautiful garden. There she joins the Queen of Hearts in a bizarre croquet game using flamingoes and hedgehogs. She meets the Mock Turtle and Gryphon, then attends the trial of the Knave of Hearts accused of stealing tarts. Alice grows large and confronts the Queen, declaring everyone 'only a pack of cards', and then wakes up next to her sister under the trees, revealing the whole adventure was a dream.",
+      "keywords": ["plot summary", "rabbit-hole", "dream", "garden", "size changes", "Caterpillar", "Cheshire Cat", "tea party", "croquet", "trial", "tarts", "woke up"],
+      "characters": ["Alice", "White Rabbit", "Caterpillar", "Cheshire Cat", "Duchess", "Mad Hatter", "March Hare", "Dormouse", "Queen of Hearts", "King of Hearts", "Knave of Hearts", "Mock Turtle", "Gryphon"],
+      "setting": "Wonderland (dream)"
+    }
+  ]
+}
