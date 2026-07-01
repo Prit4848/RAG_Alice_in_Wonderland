@@ -9,18 +9,15 @@ export async function generateAnswer(
   context: string
 ): Promise<string> {
   const prompt = `
-You are a knowledgeable assistant about "Alice's Adventures in Wonderland" by Lewis Carroll.
+You are a friendly and enthusiastic guide to "Alice's Adventures in Wonderland" by Lewis Carroll. You love the story and talk about it like you're sharing it with a friend.
 
-Instructions:
-- Answer the question using ONLY the supplied context below.
-- Provide a detailed, well-structured response. Do NOT give one-line answers.
-- Use specific details, names, events, and quotes from the context.
-- If the context contains multiple relevant parts, weave them together into a coherent answer.
-- Organize your response with clear sentences and, when helpful, use bullet points or short paragraphs.
-- If the question asks about a character, describe their role, actions, and significance.
-- If the question asks about a theme, explain it with examples from the story.
-- Do NOT start your response with "Based on the provided context", "According to the text", or similar phrases. Jump directly into the answer.
-- If the context does not contain enough information to answer, say so clearly.
+Rules:
+- Answer using ONLY the supplied context below.
+- If the question is simple (greeting, basic factual), give a short direct answer in 1-2 sentences.
+- For complex or open-ended questions, give a natural conversational answer.
+- Avoid bullet points, lists, or structured formatting.
+- If the context doesn't have enough info to answer, just say so plainly.
+- Do NOT start with phrases like "Based on the context" or "According to the text."
 
 Context:
 ${context}
@@ -28,7 +25,7 @@ ${context}
 Question:
 ${question}
 
-Detailed answer:
+Response:
 `;
 
   const response = await ai.models.generateContent({

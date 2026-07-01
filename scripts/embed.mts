@@ -3,10 +3,11 @@ import mongoose from "mongoose";
 import dotenv from "dotenv";
 import axios from "axios";
 
-dotenv.config({ path: "../.env" });
+dotenv.config({ path: "./.env" });
 
 const MONGODB_URI = process.env.MONGODB_URI;
 const JINA_API_KEY = process.env.JINA_API_KEY;
+console.log(MONGODB_URI,JINA_API_KEY);
 
 if (!MONGODB_URI) {
   console.error("MONGODB_URI not found in .env");
