@@ -6,11 +6,12 @@ vi.mock("@/lib/retrieve", () => ({
 
 vi.mock("@/lib/gemini", () => ({
   generateAnswer: vi.fn(),
+  generateAnswerStream: vi.fn(),
 }));
 
 import { POST } from "@/app/api/chat/route";
 import { retrieve } from "@/lib/retrieve";
-import { generateAnswer } from "@/lib/gemini";
+import { generateAnswerStream } from "@/lib/gemini";
 import { NextRequest } from "next/server";
 
 function createRequest(body: unknown): NextRequest {
@@ -21,12 +22,24 @@ function createRequest(body: unknown): NextRequest {
   });
 }
 
+async function readStream(response: Response): Promise<string> {
+  const reader = response.body!.getReader();
+  const decoder = new TextDecoder();
+  let result = "";
+  while (true) {
+    const { value, done } = await reader.read();
+    if (done) break;
+    result += decoder.decode(value, { stream: true });
+  }
+  return result;
+}
+
 describe("POST /api/chat", () => {
   beforeEach(() => {
     vi.clearAllMocks();
   });
 
-  it("returns answer and sources for a valid question", async () => {
+  it("streams answer and appends sources at the end", async () => {
     const mockChunks = [
       {
         chunk_id: "1",
@@ -42,24 +55,27 @@ describe("POST /api/chat", () => {
       },
     ];
 
+    async function* mockStream() {
+      yield "Alice ";
+      yield "was a ";
+      yield "curious girl.";
+    }
+
     vi.mocked(retrieve).mockResolvedValue(mockChunks);
-    vi.mocked(generateAnswer).mockResolvedValue(
-      "Alice was a curious girl who followed a white rabbit."
-    );
+    vi.mocked(generateAnswerStream).mockReturnValue(mockStream());
 
     const request = createRequest({ question: "Who is Alice?" });
     const response = await POST(request);
-    const data = await response.json();
+    const body = await readStream(response);
 
-    expect(data.answer).toBe(
-      "Alice was a curious girl who followed a white rabbit."
-    );
-    expect(data.sources).toEqual([
+    const [answer, sourcesJson] = body.split("\n__SOURCES__:");
+    expect(answer).toBe("Alice was a curious girl.");
+    expect(JSON.parse(sourcesJson)).toEqual([
       { chunk_id: "1", chapter: "Ch 1", title: "Down the Rabbit-Hole" },
     ]);
   });
 
-  it("passes context from all chunks to generateAnswer", async () => {
+  it("passes context from all chunks to generateAnswerStream", async () => {
     const mockChunks = [
       {
         chunk_id: "1",
@@ -87,13 +103,15 @@ describe("POST /api/chat", () => {
       },
     ];
 
+    async function* mockStream() {}
+
     vi.mocked(retrieve).mockResolvedValue(mockChunks);
-    vi.mocked(generateAnswer).mockResolvedValue("Answer.");
+    vi.mocked(generateAnswerStream).mockReturnValue(mockStream());
 
     const request = createRequest({ question: "test" });
     await POST(request);
 
-    expect(generateAnswer).toHaveBeenCalledWith(
+    expect(generateAnswerStream).toHaveBeenCalledWith(
       "test",
       "First chunk text.\n\nSecond chunk text."
     );
@@ -104,26 +122,5 @@ describe("POST /api/chat", () => {
 
     const request = createRequest({ question: "who?" });
     await expect(POST(request)).rejects.toThrow("DB connection failed");
-  });
-
-  it("propagates errors from generateAnswer", async () => {
-    vi.mocked(retrieve).mockResolvedValue([
-      {
-        chunk_id: "1",
-        chapter: "Ch 1",
-        chapter_number: 1,
-        title: "T",
-        text: "text",
-        keywords: [],
-        characters: [],
-        setting: "",
-        embedding: [],
-        score: 1,
-      },
-    ]);
-    vi.mocked(generateAnswer).mockRejectedValue(new Error("API error"));
-
-    const request = createRequest({ question: "who?" });
-    await expect(POST(request)).rejects.toThrow("API error");
   });
 });

@@ -27,6 +27,8 @@ export default function Home() {
     setInput("");
     setLoading(true);
 
+    const msgIndex = messages.length;
+
     try {
       const response = await fetch("/api/chat", {
         method: "POST",
@@ -39,14 +41,39 @@ export default function Home() {
           ...prev,
           { role: "assistant", content: "Oh dear! Something went wrong (server error " + response.status + "). Please try again!" },
         ]);
+        setLoading(false);
         return;
       }
 
-      const data = await response.json();
-      setMessages((prev) => [
-        ...prev,
-        { role: "assistant", content: data.answer },
-      ]);
+      const reader = response.body!.getReader();
+      const decoder = new TextDecoder();
+      let done = false;
+      let answer = "";
+
+      setMessages((prev) => [...prev, { role: "assistant", content: "" }]);
+
+      while (!done) {
+        const { value, done: readerDone } = await reader.read();
+        done = readerDone;
+        const text = decoder.decode(value ?? new Uint8Array(), { stream: true });
+
+        const sourcesIdx = text.indexOf("\n__SOURCES__:");
+        if (sourcesIdx !== -1) {
+          answer += text.slice(0, sourcesIdx);
+          setMessages((prev) => {
+            const updated = [...prev];
+            updated[updated.length - 1] = { role: "assistant", content: answer };
+            return updated;
+          });
+        } else {
+          answer += text;
+          setMessages((prev) => {
+            const updated = [...prev];
+            updated[updated.length - 1] = { role: "assistant", content: answer };
+            return updated;
+          });
+        }
+      }
     } catch {
       setMessages((prev) => [
         ...prev,
